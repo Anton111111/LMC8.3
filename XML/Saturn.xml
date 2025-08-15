@@ -757,7 +757,7 @@
     <string name="lib_Clarity_key_5">0</string>
     <string name="lib_LumaLPreset_key_5">0</string>
     <string name="lib_LumaDenoise_pro_key">0</string>
-    <string name="lib_Clarity_key_3">08902D1E</string>
+    <string name="lib_Clarity_key_3">08102D1E</string>
     <string name="lib_Clarity_key_4">0</string>
     <string name="lib_Clarity_key_2">0</string>
     <string name="lib_hdrsabre_calc1_key_5">0</string>
@@ -1175,7 +1175,7 @@
     <string name="user_7_text_front"></string>
     <string name="lib_ContrastL3a_ldr_key">0</string>
     <string name="lib_ContrastBlack_key_front">0</string>
-    <string name="pref_show_button_lut">0</string>
+    <string name="pref_show_button_lut">1</string>
     <string name="lib_user_addr_5_pro"></string>
     <string name="lib_NoiseModelShot_key_front">0</string>
     <string name="lib_SpatialDenMi4_key_pro">0</string>
@@ -1234,7 +1234,7 @@
     <string name="lib_LumaDHSabreL2_pro_key">0</string>
     <string name="lib_Hotpixelsuppres_key_front">0</string>
     <string name="pref_vffps_high_key">30</string>
-    <string name="pref_camera_hdr_plus_key">auto</string>
+    <string name="pref_camera_hdr_plus_key">on</string>
     <string name="lib_SharpPolysharp_key_pro">0</string>
     <string name="pref_izoom_key_main">5</string>
     <string name="lib_LumaDHSabreL1B_key_front">0</string>
@@ -1375,7 +1375,7 @@
     <string name="lib_Sharpness_key_5">0</string>
     <string name="lib_Sharpness_key_2">48FDE7D2</string>
     <string name="lib_SharpPolysharpThreeshold_key">0</string>
-    <string name="lib_Sharpness_key_3">08FCE7D2</string>
+    <string name="lib_Sharpness_key_3">88FBE7D2</string>
     <string name="lib_SpatialRGBKernelSize_key_front">0</string>
     <string name="lib_ContrastBlack2_ldr_key">0</string>
     <string name="pref_black_level_key">0</string>
@@ -1719,7 +1719,7 @@
     <string name="lib_Exposure_key_5">0</string>
     <string name="lib_Exposure_key_2">00502E1E</string>
     <string name="pref_gammacurve_preset_key_5">0</string>
-    <string name="lib_Exposure_key_3">0</string>
+    <string name="lib_Exposure_key_3">00902D1E</string>
     <string name="lib_LumaDHSabreL5_key_2">0</string>
     <string name="lib_LumaDHSabreL5_key_3">0</string>
     <string name="lib_LumaDHSabreL5_key_4">0</string>
@@ -2112,7 +2112,7 @@
     <string name="pref_raw_key_front">0</string>
     <string name="lib_SpatialMergeDropExcessFrames_pro_key">0</string>
     <string name="pref_shasta_frames_key">0</string>
-    <string name="pref_load_lut_key">Default</string>
+    <string name="pref_load_lut_key">06_Black and White LUTs_Cinema Deep.cube</string>
     <string name="lib_LumaDMSabreL1A_key_front">0</string>
     <string name="pref_c2a_antibanding_key">0</string>
     <string name="lib_LumaDHSabreL3B_pro_key">0</string>
@@ -2331,7 +2331,7 @@
     <string name="pref_hfrfileFormat_key">2</string>
     <string name="lib_LumaDHL1A_key_pro">0</string>
     <string name="lib_ISO_key_2">00004042</string>
-    <string name="lib_ISO_key_3">0000E041</string>
+    <string name="lib_ISO_key_3">00007041</string>
     <string name="lib_LumaDML4_key_front">0</string>
     <string name="pref_manual_cameraid_key">1</string>
     <string name="pref_white_level_key_front">0</string>
@@ -2845,7 +2845,7 @@
     <string name="pref_expcomp_portrait_key">0</string>
     <string name="lib_BayerNModHal1_key">0</string>
     <string name="lib_LumaDMSabreL1B_pro_key">0</string>
-    <string name="lib_ISO_key">0000A041</string>
+    <string name="lib_ISO_key">00009041</string>
     <string name="lib_user_addr_12_pro"></string>
     <string name="pref_af_mode_back">0</string>
     <string name="pref_audioSampleRate_key">48000</string>
@@ -2942,7 +2942,7 @@
     <string name="lib_Highlight2_key_4">0</string>
     <string name="lib_LumaDLSabreL2B_pro_key">0</string>
     <string name="lib_ContrastL2_key">000000000000E03F</string>
-    <string name="pref_nm_coeff_key"></string>
+    <string name="pref_nm_coeff_key">0.075</string>
     <string name="lib_Highlight2_key_2">0</string>
     <string name="pref_video_hevc_setting_key">0</string>
     <string name="pref_satcct_key_front">1.0</string>
@@ -3271,7 +3271,7 @@
     <string name="pref_color_transform_key_3">6</string>
     <string name="pref_color_transform_key_5">2</string>
     <string name="lib_HDRRangePlus_key">0230241E</string>
-    <string name="pref_load_lut_key_3">Default</string>
+    <string name="pref_load_lut_key_3">06_Black and White LUTs_Cinema Deep.cube</string>
     <string name="pref_load_lut_key_2">Default</string>
     <string name="lib_LumaDML3A_key">0</string>
     <string name="lib_SharpNew2_key_5">0</string>
